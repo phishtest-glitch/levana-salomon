@@ -83,6 +83,12 @@
   <h2>La Houppa</h2>
   <img class="arc" src="img/arc.webp" alt="« Ani lédodi védodi li », en hébreu : אני לדודי ודודי לי" width="1100" height="256" loading="lazy">
   <img class="broderie fresque-houppa" src="img/houppa-peinte.webp" alt="La houppa fleurie vue de face, peinte en fresque" width="1520" height="1208" loading="lazy">
+  <style>
+    /* le trait s'arrête avec les parents ; Levana & Salomon ont leur propre ligne */
+    .maries::before{bottom:26px!important}
+    .maries.les-deux{margin-top:0}
+    .maries.les-deux::before{display:none}
+  </style>
   <div class="maries">
     <div class="gp"><p class="parent"><small>Mr</small><b>Maurice</b><span>Zerbib</span></p></div>
     <div class="gp"><p class="parent"><small>Mr et Mme</small><b>Albert &amp; Daisy</b><span>Uzan</span></p></div>
@@ -92,8 +98,10 @@
       <p class="parent"><small>Mr et Mme</small><b>Michaël &amp; Mylène</b><span>Azuelos</span></p>
     </div>
     <div class="pa"><p class="parent"><small>Mr et Mme</small><b>Philip &amp; Joëlle</b><span>Elbez</span></p></div>
+  </div>
+  <p class="annonce">Ont la joie de vous faire part <br>du mariage de leurs petits-enfants et enfants</p>
+  <div class="maries les-deux">
     <i class="union" aria-hidden="true">&amp;</i>
-    <p class="annonce">Ont la joie de vous faire part <br>du mariage de leurs petits-enfants et enfants</p>
     <p class="nom"><b>Levana Haya</b><span lang="he" dir="rtl">לְבָנָה חַיָּה</span></p>
     <p class="nom"><b>Salomon</b><span lang="he" dir="rtl">שְׁלֹמֹה</span></p>
   </div>
