@@ -84,22 +84,25 @@
   <img class="arc" src="img/arc.webp" alt="« Ani lédodi védodi li », en hébreu : אני לדודי ודודי לי" width="1100" height="256" loading="lazy">
   <img class="broderie fresque-houppa" src="img/houppa-peinte.webp" alt="La houppa fleurie vue de face, peinte en fresque" width="1520" height="1208" loading="lazy">
   <style>
-    /* le trait s'arrête avec les parents ; Levana & Salomon ont leur propre ligne */
-    .maries::before{bottom:26px!important}
+    /* une personne par ligne : famille de Levana à gauche, famille de Salomon à droite */
+    .lignes{display:flex;justify-content:space-between;align-items:flex-end;width:calc(100% + 24px);max-width:920px;margin:6px -12px 0;font-weight:600;font-size:min(calc((100vw - 12px)/29.6),1.62rem);line-height:1.75;white-space:nowrap}
+    .lignes div:last-child{text-align:right}
+    .annonce{max-width:none;margin:8px -12px 4px;font-weight:600;font-size:min(calc((100vw - 14px)/30.2),1.62rem);white-space:nowrap}
     .maries.les-deux{margin-top:0}
     .maries.les-deux::before{display:none}
   </style>
-  <div class="maries">
-    <div class="gp"><p class="parent"><small>Mr</small><b>Maurice</b><span>Zerbib</span></p></div>
-    <div class="gp"><p class="parent"><small>Mr et Mme</small><b>Albert &amp; Daisy</b><span>Uzan</span></p></div>
-    <div class="pa">
-      <p class="parent"><small>Mr</small><b>Dominique</b><span>Samama</span></p>
-      <i class="et" aria-label="et">&amp;</i>
-      <p class="parent"><small>Mr et Mme</small><b>Michaël &amp; Mylène</b><span>Azuelos</span></p>
+  <div class="lignes">
+    <div>
+      <p>Mr Maurice Zerbib</p>
+      <p>Mr Dominique Samama</p>
+      <p>Mr et Mme Michaël &amp; Mylène Azuelos</p>
     </div>
-    <div class="pa"><p class="parent"><small>Mr et Mme</small><b>Philip &amp; Joëlle</b><span>El bez</span></p></div>
+    <div>
+      <p>Mr et Mme Albert &amp; Daisy Uzan</p>
+      <p>Mr et Mme Philip &amp; Joëlle El bez</p>
+    </div>
   </div>
-  <p class="annonce">Ont la joie de vous faire part <br>du mariage de leurs petits-enfants et enfants</p>
+  <p class="annonce">Ont la joie de vous faire part du mariage de leurs petits-enfants et enfants</p>
   <div class="maries les-deux">
     <i class="union" aria-hidden="true">&amp;</i>
     <p class="nom"><b>Levana Haya</b><span lang="he" dir="rtl">לְבָנָה חַיָּה</span></p>
