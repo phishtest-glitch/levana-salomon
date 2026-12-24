@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mariage de Levana Haya et Salomon</title>
+<meta name="claude:search" content="Faire-part de mariage en ligne de Levana Haya et Salomon, brodé ivoire sur lin beige. Une enveloppe en 3D s'ouvre en musique, puis on découvre la houppa et la soirée, avec les itinéraires, le calendrier et le formulaire de réponse.">
+<meta name="description" content="Levana Haya et Salomon vous invitent à leur mariage, le 10 mars 2027 à Marseille.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mariage de Levana Haya et Salomon">
+<meta property="og:description" content="Ouvrez votre invitation. 10 mars 2027, Marseille.">
+<meta property="og:image" content="img/partage.jpg">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e8dcc8">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="favicon.png">
+<link rel="preload" href="fonts/great-vibes-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=8">
+<script>document.documentElement.classList.add('js','ferme')</script>
+</head>
+<body>
+
+<audio id="musique" loop preload="auto"></audio>
+
+<!-- ═════════ L'ENVELOPPE ═════════ -->
+<div id="enveloppe" role="dialog" aria-label="Votre invitation">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <img class="sceau" src="img/medaillon.webp" alt="" width="820" height="820">
+  <button id="ouvrir" class="bouton" type="button">Voir l'invitation</button>
+</div>
+
+<!-- ═════════ BARRE DU HAUT ═════════ -->
+<header class="barre" id="barre">
+  <button class="ouvre-menu" id="ouvre-menu" type="button" aria-expanded="false" aria-controls="menu">
+    <span class="traits" aria-hidden="true"><i></i><i></i><i></i></span><span>Menu</span>
+  </button>
+  <nav class="liens" aria-label="Sections">
+    <a href="#houppa">La Houppa</a><a href="#soiree">La Soirée</a><a href="#reponse">Votre réponse</a>
+  </nav>
+  <p class="mini" aria-hidden="true"><b data-c="j">–</b> j <b data-c="h">–</b> h <b data-c="m">–</b> min <b data-c="s">–</b> s</p>
+  <a class="logo" href="#accueil" aria-label="Retour à l'accueil"><img src="img/logo.svg" alt="" width="52" height="53"></a>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true" inert>
+  <button class="ferme-menu" id="ferme-menu" type="button" aria-label="Fermer le menu"></button>
+  <img class="menu-logo" src="img/logo-brode.webp" alt="" width="900" height="777" loading="lazy">
+  <a href="#accueil">Accueil</a><a href="#houppa">La Houppa</a><a href="#soiree">La Soirée</a><a href="#reponse">Votre réponse</a>
+  <img class="menu-fleurs" src="img/guirlande.webp" alt="" width="1100" height="202" loading="lazy">
+</div>
+
+<main>
+
+<!-- ═════════ ACCUEIL ═════════ -->
+<section class="accueil" id="accueil">
+  <img class="coin coin-a" src="img/coin.webp" alt="" width="820" height="818">
+  <img class="coin coin-b" src="img/coin.webp" alt="" width="820" height="818">
+  <div class="petales" aria-hidden="true"></div>
+  <div class="accueil-centre">
+    <h1>
+      <span class="lu">Levana Haya &amp; Salomon</span>
+      <picture>
+        <source media="(min-width: 860px), (orientation: landscape) and (max-height: 520px)" srcset="img/noms.webp" width="1900" height="269">
+        <img src="img/noms-m.webp" alt="" width="1150" height="605">
+      </picture>
+    </h1>
+    <p class="accueil-date">10 mars 2027</p>
+    <p class="hebraique" lang="he" dir="rtl">א׳ אדר ב׳ תשפ״ז</p>
+    <div class="rebours" id="rebours" role="timer" aria-label="Compte à rebours avant la Houppa">
+      <div><b data-c="j">–</b><span>Jours</span></div>
+      <div><b data-c="h">–</b><span>Heures</span></div>
+      <div><b data-c="m">–</b><span>Minutes</span></div>
+      <div><b data-c="s">–</b><span>Secondes</span></div>
+    </div>
+    <a class="descendre" href="#houppa" aria-label="Découvrir la suite">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- ═════════ HOUPPA ═════════ -->
+<section class="scene houppa" id="houppa">
+  <p class="bsd" lang="he" dir="rtl">בס״ד</p>
+  <h2>La Houppa</h2>
+  <img class="arc" src="img/arc.webp" alt="« Ani lédodi védodi li », en hébreu : אני לדודי ודודי לי" width="1100" height="256" loading="lazy">
+  <img class="belle belle-houppa" src="img/photo-houppa-1000.jpg" srcset="img/photo-houppa-1000.jpg 1000w, img/photo-houppa-2000.jpg 2000w" sizes="(min-width: 900px) 1000px, 100vw" alt="La houppa fleurie, ses colonnes de voile et ses bouquets" width="2000" height="1500" loading="lazy">
+  <div class="lignee">
+    <img class="lignee-fleurs" src="img/guirlande.webp" alt="" width="1100" height="202" loading="lazy">
+    <h3>Leurs grands-parents</h3>
+    <div class="cote"><p class="pers"><small>Mr</small><b>Maurice</b><span>Zerbib</span></p></div>
+    <div class="cote"><p class="pers"><small>Mr et Mme</small><b>Albert <i>&amp;</i> Daisy</b><span>Uzan</span></p></div>
+    <h3>Leurs parents</h3>
+    <div class="cote">
+      <p class="pers"><small>Mr</small><b>Dominique</b><span>Samama</span></p>
+      <i class="lien" aria-label="et">&amp;</i>
+      <p class="pers"><small>Mr et Mme</small><b>Michaël <i>&amp;</i> Mylène</b><span>Azuelos</span></p>
+    </div>
+    <div class="cote"><p class="pers"><small>Mr et Mme</small><b>Philip <i>&amp;</i> Joëlle</b><span>Elbez</span></p></div>
+  </div>
+  <div class="texte large">
+    <p>ont la joie de vous faire part du mariage <br>de leurs petits-enfants et enfants</p>
+    <div class="couple">
+      <p><b>Levana Haya</b><span lang="he" dir="rtl">לְבָנָה חַיָּה</span></p>
+      <i aria-hidden="true">&amp;</i>
+      <p><b>Salomon</b><span lang="he" dir="rtl">שְׁלֹמֹה</span></p>
+    </div>
+    <p>et seraient honorés de votre présence <br>à la cérémonie religieuse qui aura lieu</p>
+    <p class="quand">Mercredi 10 mars 2027<br>à 15h</p>
+    <p class="hebraique" lang="he" dir="rtl">א׳ אדר ב׳ תשפ״ז</p>
+    <p class="ou"><strong>Grande Synagogue de Marseille</strong><br>117, rue de Breteuil<br>13009 Marseille</p>
+    <div class="actions">
+      <a class="bouton" target="_blank" rel="noopener" href="https://waze.com/ul?ll=43.2870914%2C5.3771895&amp;navigate=yes"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.4 7-12A7 7 0 0 0 5 9c0 5.600 7 12 7 12Z"/><circle cx="12" cy="9" r="2.4"/></svg>Itinéraire Waze</a>
+      <a class="bouton clair" data-cal="houppa" href="cal/houppa.ics"><svg viewBox="0 0 24 24"><rect x="4" y="5.500" width="16" height="15" rx="1.500"/><path d="M4 10h16M8.500 3v4M15.500 3v4"/></svg>Ajouter au calendrier</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ PENSÉE ═════════ -->
+<section class="pensee" aria-label="En pensée avec nos grands-parents">
+  <img src="img/brin.webp" alt="" width="460" height="106" loading="lazy">
+  <p>Une tendre pensée pour nos grands-parents disparus,</p>
+  <p class="prenoms"><span>Papi Chlomo</span> <span>et Mamie Rosette Elbez</span> <small>zatsal</small></p>
+  <p class="prenoms"><span>Papi Roger</span> <span>et Mamie Rosianne</span> <small>zatsal</small></p>
+  <p>et une pensée toute particulière pour</p>
+  <p class="prenoms">Mamie Dina <small>zatsal</small></p>
+</section>
+
+<!-- ═════════ SOIRÉE ═════════ -->
+<section class="scene soiree" id="soiree">
+  <h2>La Soirée</h2>
+  <img class="broderie" src="img/soiree.webp" alt="Les calanques de Marseille au clair de lune, brodées dans un cercle fleuri" width="1200" height="1020" loading="lazy">
+  <div class="texte">
+    <p>La cérémonie sera suivie de la soirée</p>
+    <p class="quand">Mercredi 10 mars 2027<br>à partir de 19h</p>
+    <p class="ou"><strong>Domaine des Calanques</strong><br>229, route Léon Lachamp<br>13009 Marseille</p>
+    <div class="actions">
+      <a class="bouton" target="_blank" rel="noopener" href="https://waze.com/ul?ll=43.249345%2C5.4521858&amp;navigate=yes"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.4 7-12A7 7 0 0 0 5 9c0 5.600 7 12 7 12Z"/><circle cx="12" cy="9" r="2.4"/></svg>Itinéraire Waze</a>
+      <a class="bouton clair" data-cal="soiree" href="cal/soiree.ics"><svg viewBox="0 0 24 24"><rect x="4" y="5.500" width="16" height="15" rx="1.500"/><path d="M4 10h16M8.500 3v4M15.500 3v4"/></svg>Ajouter au calendrier</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ RÉPONSE ═════════ -->
+<section class="reponse" id="reponse">
+  <h2>Votre réponse</h2>
+  <p class="intro">Nous avons hâte de partager ces moments de bonheur avec vous&nbsp;!</p>
+  <div class="carte">
+    <form id="formulaire" novalidate>
+      <div class="duo">
+        <label>Nom<input id="f-nom" name="nom" type="text" autocomplete="family-name" required></label>
+        <label>Prénom<input id="f-prenom" name="prenom" type="text" autocomplete="given-name" required></label>
+      </div>
+      <fieldset data-ev="houppa"><legend>La Houppa <small>10 mars, 15h</small></legend></fieldset>
+      <fieldset data-ev="soiree"><legend>La Soirée <small>10 mars, 19h</small></legend></fieldset>
+      <label>Un petit mot pour les mariés<textarea id="f-message" name="message" rows="3" maxlength="1500"></textarea></label>
+      <p class="alerte" id="alerte" role="alert" hidden></p>
+      <button class="bouton" id="envoyer" type="submit">Envoyer ma réponse</button>
+    </form>
+    <div class="merci" id="merci" tabindex="-1" hidden>
+      <p class="merci-titre">Merci <span id="merci-nom"></span></p>
+      <p>Votre réponse est bien enregistrée.</p>
+    </div>
+  </div>
+</section>
+<!-- ═════════ CONTACT ═════════ : les numéros se règlent dans js/config.js -->
+<section class="contact" id="contact" hidden>
+  <h2>Nous joindre</h2>
+  <div class="actions" id="numeros"></div>
+</section>
+</main>
+
+<footer>
+  <img src="img/logo-brode.webp" alt="" width="900" height="777" loading="lazy">
+  <p class="noms">Levana Haya &amp; Salomon</p>
+  <p>10 mars 2027</p>
+</footer>
+
+<button class="son" id="son" type="button" aria-label="Couper la musique" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M9 6v12M15 6v12"/><path class="lire" d="M9 6.500v11l8.500-5.500z"/></svg>
+</button>
+
+<script src="js/config.js?v=8"></script>
+<script src="js/three.min.js?v=8"></script>
+<script src="js/enveloppe.js?v=8"></script>
+<script src="js/site.js?v=8"></script>
+</body>
+</html>
