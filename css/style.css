@@ -212,7 +212,7 @@ footer img{width:170px;margin-bottom:8px}
 main{overflow:hidden;overflow:clip}
 
 /* ── touches de rose et de blanc ── */
-.union,.oui em{color:var(--rose)}
+.oui em{color:var(--rose)}
 .descendre{color:var(--rose);outline-color:rgba(208,111,136,.75)}
 .carte{margin-top:62px;padding-top:58px}
 .carte::after{content:"";position:absolute;left:50%;top:0;width:min(88%,440px);aspect-ratio:1100/200;transform:translate(-50%,-56%);background:url(../img/guirlande.webp) center/contain no-repeat;pointer-events:none}
